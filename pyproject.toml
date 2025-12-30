@@ -1,0 +1,25 @@
+[project]
+name = "icd10-llmops"
+version = "0.1.0"
+description = "ICD-10 LLMOps Application"
+requires-python = ">=3.10"
+dependencies = [
+    "faiss-cpu==1.7.4",
+    "httpx>=0.28.1",
+    "ipykernel==6.29.0",
+    "ipython==8.18.1",
+    "langchain>=0.2.0",
+    "langchain-community>=0.2.0",
+    "langchain-openai>=0.1.0",
+    "langchainhub>=0.1.14",
+    "langsmith>=0.1.0",
+    "openai>=1.10.0",
+    "pandas>=2.0.0",
+    "pdf2image>=1.17.0",
+    "pypdf>=4.0.0",
+    "python-dotenv>=1.0.0",
+    "ragas>=0.1.0",
+    "setuptools>=56.0.0",
+    "streamlit>=1.28.0",
+    "wheel>=0.42.0",
+]
